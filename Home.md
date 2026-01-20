@@ -4,8 +4,8 @@
 
 ## 📚 Documentation
 *   [Getting Started](https://github.com/SergioXp/AloeSplit-Public/blob/main/README.md)
-*   **FAQ** (Coming Soon)
-*   **Architecture Overview** (Coming Soon)
+*   [FAQ](FAQ)
+*   [Architecture Overview](Architecture-Overview)
 
 ## 🤝 Community
 *   [Report a Bug](https://github.com/SergioXp/AloeSplit-Public/issues/new?template=bug_report.md)
